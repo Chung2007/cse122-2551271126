@@ -52,4 +52,4 @@ ex14/
 - Họ tên: Lương Thành Chung
 - MSSV: 2551271126
 - Môn học: CSE122
-- GitHub: [Chung2007](https://github.com/bonohope)
+- GitHub: [Chung2007](https://github.com/Chung2007)
