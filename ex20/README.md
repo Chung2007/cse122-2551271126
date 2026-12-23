@@ -46,17 +46,17 @@ ex20/
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/bonohope/cse122-2551271178.git
+   git clone https://github.com/Chung2007/cse122-2551271126.git
    ```
 2. Mở thư mục `ex20/`.
 3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
    hoặc chạy `npm run ex20` ở thư mục gốc.
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex20/
+**Demo trực tiếp (GitHub Pages):** https://Chung2007.github.io/cse122-2551271126/ex20/
 
 ## Author / Contact
 
-- Họ tên: Nguyễn Tuấn Long
-- MSSV: 2551271178
+- Họ tên: Lương Thành Chung
+- MSSV: 2551271126
 - Môn học: CSE122
-- GitHub: [bonohope](https://github.com/bonohope)
+- GitHub: [Chung2007](https://github.com/Chung2007)
