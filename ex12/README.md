@@ -55,7 +55,7 @@ ex12/
    (hoặc `npm run ex12` ở thư mục gốc).
 4. Nhập Ngày, Tháng, Năm rồi bấm **In lịch** (hoặc nhấn Enter).
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex12/
+**Demo trực tiếp (GitHub Pages):** https://Chung2007.github.io/cse122-2551271126/ex12/
 
 ## Công nghệ
 
@@ -66,7 +66,7 @@ ex12/
 
 ## Author / Contact
 
-- Họ tên: Nguyễn Tuấn Long
-- MSSV: 2551271178
+- Họ tên: Lương Thành Chung
+- MSSV: 2551271126
 - Môn học: CSE122
-- GitHub: [bonohope](https://github.com/bonohope)
+- GitHub: [Chung2007](https://github.com/Chung2007)
