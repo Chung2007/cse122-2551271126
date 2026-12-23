@@ -48,7 +48,7 @@ ex12/
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/bonohope/cse122-2551271178.git
+   git clone https://github.com/Chung2007/cse122-2551271126.git
    ```
 2. Mở thư mục `ex12/`.
 3. Mở `index.html` bằng trình duyệt hoặc dùng extension **Live Server** trong VS Code
