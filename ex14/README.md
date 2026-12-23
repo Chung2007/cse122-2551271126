@@ -39,7 +39,7 @@ ex14/
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/bonohope/cse122-2551271178.git
+   git clone https://github.com/Chung2007/cse122-2551271126.git
    ```
 2. Mở thư mục `ex14/`.
 3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
